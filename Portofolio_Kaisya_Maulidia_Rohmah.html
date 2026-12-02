@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kaisya Maulidia Rohmah – Portofolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f3f8f6; --surface:#ffffff; --ink:#16302e; --muted:#4f6764; --bub:#e3f1ed;
+  --brand:#0f5c57; --brand-ink:#ffffff; --accent:#f2b84b; --line:#d5e4df;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0e1f1d;--surface:#15302d;--ink:#e8f3f0;--muted:#a3bdb8;--brand:#6fd3c6;--brand-ink:#0e1f1d;--accent:#f2b84b;--line:#27463f;--bub:#1d4a44;color-scheme:dark}
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65;font-size:1.0625rem}
+h1,h2,h3{font-family:"Bricolage Grotesque","Figtree",system-ui,sans-serif;line-height:1.15;margin:0}
+a{color:var(--brand)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+header.hero{padding:4rem 0 3rem}
+.hero h1{font-size:clamp(2.4rem,8vw,3.8rem);letter-spacing:-.02em}
+.hero p.lead{font-size:1.2rem;max-width:34rem;margin:1.1rem 0 1.6rem;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--brand)}
+.btn.main{background:var(--brand);color:var(--brand-ink)}
+.btn.alt{color:var(--brand);background:transparent}
+section{padding:2.6rem 0;border-top:1px solid var(--line)}
+section h2{font-size:1.7rem;margin-bottom:1.2rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem}
+.box h3{font-size:1.1rem;margin-bottom:.35rem}
+.box p{margin:0;color:var(--muted);font-size:.98rem}
+.job{background:var(--surface);border-left:6px solid var(--accent);border-radius:6px 14px 14px 6px;padding:1.1rem 1.3rem;margin-bottom:1rem}
+.job h3{font-size:1.15rem}
+.job .meta{color:var(--muted);font-size:.95rem;margin:.15rem 0 .6rem}
+.job ul{margin:0;padding-left:1.15rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0;list-style:none}
+.chips li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-size:.97rem}
+.story{font-family:"Bricolage Grotesque","Figtree",system-ui,sans-serif;font-size:clamp(1.4rem,4.5vw,1.9rem);line-height:1.3;font-weight:600;margin:0 0 1rem;padding-left:1rem;border-left:6px solid var(--accent)}
+.trio{margin-top:1.4rem}
+.tag{display:inline-block;background:var(--accent);color:#2a2000;font-weight:600;font-size:.85rem;padding:.15rem .7rem;border-radius:999px;margin-bottom:.6rem}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tag{color:#2a2000}}
+.chat{display:flex;flex-direction:column;gap:.55rem;margin-top:.7rem}
+.msg{max-width:92%;padding:.6rem .9rem;border-radius:14px;font-size:.98rem;line-height:1.5}
+.msg small{display:block;font-weight:700;color:var(--ink);font-size:.82rem;margin-bottom:.25rem}
+.msg.cust{align-self:flex-start;background:var(--bg);border:1px solid var(--line)}
+.msg.cs{align-self:flex-end;background:var(--bub)}
+.note{color:var(--muted);font-size:.95rem;margin:0 0 1rem}
+.focus{margin-top:.8rem !important;font-size:.9rem !important}
+h3.sub{font-size:1.2rem;margin:2rem 0 .4rem}
+.tablewrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.95rem}
+th,td{text-align:left;padding:.65rem .9rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bub);font-weight:600}
+tr:last-child td{border-bottom:0}
+footer{padding:2.5rem 0 3.5rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Halo, saya Kaisya Maulidia Rohmah</h1>
+  <p class="lead">Mahasiswa Perbankan Syariah yang komunikatif, sabar, dan teliti. Siap membantu tim Anda memberikan layanan pelanggan (Customer Service / Chat Support) yang ramah, cepat tanggap, dan solutif secara remote.</p>
+  <div class="btns">
+    <a class="btn main" href="https://wa.me/6281222624058">Chat via WhatsApp</a>
+    <a class="btn alt" href="mailto:ksyamaulidia@gmail.com">Kirim email</a>
+  </div>
+</div></header>
+
+<main class="wrap">
+<section id="tentang">
+  <h2>Tentang saya</h2>
+  <p class="story">Saya menyukai pekerjaan yang tertata rapi, namun tetap memberi ruang untuk berkreasi.</p>
+  <p>Saat ini saya menempuh pendidikan S1 Perbankan Syariah di Universitas Islam Siber Syekh Nurjati Cirebon. Sejak SMA, saya terbiasa bekerja dalam tim, mulai dari mengelola pencatatan kegiatan organisasi, menghitung HPP produk, hingga terlibat dalam produksi video lomba. Saya masih berada di awal perjalanan, dan karena itu saya ingin terus belajar melalui pekerjaan remote sambil memperdalam pemahaman tentang keuangan syariah. Saya memiliki perangkat laptop/ponsel serta koneksi internet yang stabil, dan siap bekerja secara fleksibel (part-time/shift) menyesuaikan jadwal operasional tim.</p>
+  <div class="grid trio">
+    <div class="box"><span class="tag">Teliti</span><h3>Rapi soal catatan dan angka</h3><p>Pernah jadi sekretaris organisasi dan anggota tim keuangan yang menghitung HPP.</p></div>
+    <div class="box"><span class="tag">Kreatif</span><h3>Juara 1 lomba video</h3><p>Ikut produksi dan berperan langsung di video kreatif tingkat sekolah.</p></div>
+    <div class="box"><span class="tag">Mau belajar</span><h3>Aktif ikut kegiatan</h3><p>Seleksi Duta Perbankan Syariah, Olimpiade Bahasa Arab, dan OSN.</p></div>
+  </div>
+</section>
+
+<section id="bantu">
+  <h2>Yang bisa saya bantu</h2>
+  <div class="grid">
+    <div class="box"><h3>Layanan chat dan respons cepat</h3><p>Membalas pertanyaan pelanggan di WhatsApp, email, atau media sosial dengan bahasa yang sopan dan sesuai panduan produk.</p></div>
+    <div class="box"><h3>Penanganan keluhan</h3><p>Mendengarkan kendala pelanggan dengan empati dan memberikan solusi yang jelas serta menenangkan.</p></div>
+    <div class="box"><h3>Pencatatan data dan laporan harian</h3><p>Merekap riwayat pesanan atau keluhan pelanggan secara rapi menggunakan Google Sheets.</p></div>
+  </div>
+</section>
+
+<section id="simulasi">
+  <h2>Contoh simulasi layanan pelanggan</h2>
+  <p class="note">Tiga percakapan latihan buatan saya sendiri (toko dan pelanggannya fiktif), untuk menunjukkan cara saya menulis dan bersikap saat melayani pembeli.</p>
+  <div class="grid">
+<div class="box"><span class="tag">Pertanyaan stok</span><h3>Stok barang</h3><div class="chat"><div class="msg cust"><small>Pelanggan</small>Kak, tas warna hitam ukuran M masih ada?</div><div class="msg cs"><small>Saya (CS)</small>Halo, Kak! Terima kasih sudah menghubungi Toko Contoh. Saya cek stoknya dulu ya, mohon ditunggu sebentar.</div><div class="msg cs"><small>Saya (CS)</small>Terima kasih sudah menunggu, Kak. Tas hitam ukuran M masih tersedia 2 buah. Mau saya bantu buatkan pesanannya sekarang?</div></div><p class="focus">Yang saya jaga: sapaan ramah dan memastikan stok dulu sebelum menjawab.</p></div><div class="box"><span class="tag">Keterlambatan</span><h3>Pesanan belum sampai</h3><div class="chat"><div class="msg cust"><small>Pelanggan</small>Pesanan saya sudah 5 hari belum sampai. Gimana ini?</div><div class="msg cs"><small>Saya (CS)</small>Mohon maaf atas ketidaknyamanannya, Kak. Saya paham menunggu selama itu pasti membuat khawatir. Boleh saya minta nomor pesanannya agar saya cek status pengirimannya?</div><div class="msg cs"><small>Saya (CS)</small>Terima kasih, Kak. Paketnya masih di gudang transit. Saya sudah teruskan ke pihak ekspedisi dan akan mengabari Kakak lagi besok sore. Kalau belum sampai juga, kami carikan solusi penggantinya.</div></div><p class="focus">Yang saya jaga: mengakui perasaan pelanggan, lalu memberi langkah dan waktu yang jelas.</p></div><div class="box"><span class="tag">Salah kirim</span><h3>Barang tidak sesuai</h3><div class="chat"><div class="msg cust"><small>Pelanggan</small>Saya pesan warna biru, tapi yang datang warna merah.</div><div class="msg cs"><small>Saya (CS)</small>Mohon maaf atas kekeliruannya, Kak. Itu kesalahan dari pihak kami. Boleh kirimkan foto paket dan nomor pesanannya? Setelah itu kami proses penukaran ke warna biru tanpa biaya tambahan.</div></div><p class="focus">Yang saya jaga: bertanggung jawab, meminta bukti seperlunya, dan menawarkan solusi langsung.</p></div>
+  </div>
+  <h3 class="sub">Contoh rekap data harian</h3>
+  <p class="note">Contoh latihan dengan data fiktif, seperti yang saya susun di Google Sheets untuk mencatat keluhan dan pesanan pelanggan.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Tanggal</th><th>Nama pelanggan</th><th>Kendala</th><th>Status penyelesaian</th></tr></thead>
+    <tbody><tr><td>02/12/2026</td><td>Pelanggan A</td><td>Pesanan belum sampai (5 hari)</td><td>Dalam proses: dicek ke ekspedisi</td></tr><tr><td>02/12/2026</td><td>Pelanggan B</td><td>Warna barang tidak sesuai</td><td>Selesai: penukaran diproses</td></tr><tr><td>02/12/2026</td><td>Pelanggan C</td><td>Menanyakan stok tas hitam M</td><td>Selesai: stok tersedia, pesanan dibuat</td></tr><tr><td>03/12/2026</td><td>Pelanggan D</td><td>Barang rusak saat diterima</td><td>Menunggu foto dari pelanggan</td></tr></tbody>
+  </table></div>
+</section>
+
+<section id="pengalaman">
+  <h2>Pengalaman</h2>
+  <div class="job">
+    <h3>Sekretaris, Organisasi Cinem4</h3>
+    <div class="meta">MAN 4 Cirebon · 2024</div>
+    <ul>
+      <li>Mengelola administrasi dan pencatatan kegiatan organisasi.</li>
+      <li>Berkoordinasi dengan pengurus dan anggota saat program berjalan.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Anggota Tim Keuangan, Program Tata Boga Kelas</h3>
+    <div class="meta">MAN 4 Cirebon · 2024</div>
+    <ul>
+      <li>Menghitung Harga Pokok Penjualan (HPP) produk.</li>
+      <li>Membantu kebutuhan operasional program.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Anggota Tim dan Pemeran, Lomba Video Kreatif</h3>
+    <div class="meta">Tingkat sekolah · 2023</div>
+    <ul>
+      <li>Berkolaborasi dalam tim produksi video hingga meraih Juara 1.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="skill">
+  <h2>Kemampuan</h2>
+  <ul class="chips">
+    <li>Komunikasi tertulis yang empatik</li><li>Penanganan komplain</li><li>Google Docs</li><li>Google Sheets</li><li>Microsoft Word</li><li>Dasar Microsoft Excel</li><li>Canva</li><li>Manajemen waktu</li><li>Teliti</li><li>Kerja tim</li>
+  </ul>
+</section>
+
+<section id="lainnya">
+  <h2>Kegiatan lain</h2>
+  <ul>
+    <li>Perwakilan kelas pada seleksi Duta Perbankan Syariah, 2026</li>
+    <li>Peserta Olimpiade Bahasa Arab dan Olimpiade Sains Nasional (OSN)</li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">
+  Mau ngobrol soal kerja sama? Hubungi saya di <a href="mailto:ksyamaulidia@gmail.com">ksyamaulidia@gmail.com</a> atau <a href="https://wa.me/6281222624058">WhatsApp +62 812-2262-4058</a>. Domisili: Cirebon.
+</div></footer>
+</body>
+</html>
